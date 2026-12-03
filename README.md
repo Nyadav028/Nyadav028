@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I’m Neeraj Yadav
 
-<!--
-**Nyadav028/Nyadav028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computational Materials Engineering · M.Tech, IIT Delhi**
 
-Here are some ideas to get you started:
+I use first-principles simulations and machine learning to study how
+atomic structure influences the behavior of functional materials.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 M.Tech research
+
+- **Hot-hole relaxation in Cs₂AgBiBr₆** — Investigated how lattice strain
+  affects hot-hole relaxation using DFT, ab initio molecular dynamics,
+  and nonadiabatic molecular dynamics.
+- **Machine-learned interatomic potentials for halide perovskites** — Used
+  graph neural networks to learn energies and atomic forces from DFT
+  calculations and accelerate molecular dynamics simulations.
+
+### 💻 Methods & tools
+
+DFT · AIMD · NAMD · VASP · OpenMX · MACE · NequIP · HamGNN · Python · HPC
